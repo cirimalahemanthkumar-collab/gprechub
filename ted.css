@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+/* HEADER */
+.topbar {
+  background: #0f172a;
+  color: white;
+  padding: 14px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar nav a {
+  color: #cbd5f5;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+  
+}
+
+/* HERO STRIP */
+.hero-strip {
+  height: 8px;
+  background: #ef4444;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* CARD ROW */
+.card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-card {
+  border-radius: 12px;
+  padding: 20px;
+  color: white;
+}
+
+.info-card.dark {
+  background: #020617;
+}
+
+.info-card.blue {
+  background: #2563eb;
+}
+
+.info-card button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 40px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+}
+
+/* GRIDS */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.grid-1 {
+  margin-top: 20px;
+  max-width: 300px;
+}
+
+/* PROFILE CARDS */
+.profile-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  height: 130px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.profile-card h4 {
+  margin-bottom: 4px;
+}
+
+/* HALL OF FAME */
+.hall-card {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  max-width: 420px;
+}
+
+.hall-card button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #facc15;
+}
+
+/* SUBTEAMS */
+.subteam {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.subteam button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+  background: white;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  color: #94a3b8;
+  text-align: center;
+  padding: 14px;
+  margin-top: 50px;
+}

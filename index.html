@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPREC | Club Login Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <div class="side-panel">
+            <div class="overlay"></div>
+            <div class="content">
+                <h1>GPREC Hub</h1>
+                <p>Connecting the brightest minds across our campus clubs.</p>
+                
+                <!--<div class="club-grid">
+                    <div class="club-tag">IEEE</div>
+                    <div class="club-tag">CSI</div>
+                    <div class="club-tag">ISTE</div>
+                    <div class="club-tag">ACM</div>
+                    <div class="club-tag">WIE</div>
+                    <div class="club-tag">CodeChef</div>
+                    <div class="club-tag">GDSC</div>
+                </div>!-->
+            </div>
+        </div>
+
+        <div class="form-section">
+            <div class="login-card">
+                <h2>Welcome Back</h2>
+                <p class="subtitle">Log in to manage your club activities</p>
+                
+                <form action="login.php" method="POST">
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your ID" required>
+
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" class="login-btn">Login to Portal</button>
+                    
+                    <div class="footer-links">
+                        <a href="#">Forgot Password?</a>
+                        <!--<span>|</span>
+                        <a href="#">Join a Club</a>!-->
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+/* Color Palette:
+   Maroon: #800000;
+   Golden: #D4AF37;
+   Dark Gold: #B8860B;
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-container {
+    display: flex;
+    width: 900px;
+    height: 550px;
+    background: #fff;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Side Panel - Maroon Theme */
+.side-panel {
+    flex: 1;
+    background: linear-gradient(135deg, #800000, #4d0000);
+    position: relative;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+.side-panel h1 {
+    font-size: 2.5rem;
+    color: #D4AF37; /* Golden Title */
+    margin-bottom: 10px;
+}
+
+.side-panel p {
+    font-weight: 300;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* Integrated Clubs Grid */
+.club-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.club-tag {
+    background: rgba(212, 175, 55, 0.2);
+    border: 1px solid #D4AF37;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #D4AF37;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.club-tag:hover {
+    background: #D4AF37;
+    color: #800000;
+}
+
+/* Form Section */
+.form-section {
+    flex: 1.2;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    width: 100%;
+}
+
+.login-card h2 {
+    color: #800000;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Input Styling */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #D4AF37;
+}
+
+/* The Golden Button */
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #D4AF37;
+    border: none;
+    border-radius: 8px;
+    color: #800000;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #B8860B;
+    transform: translateY(-2px);
+}
+
+.footer-links {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #800000;
+    font-weight: 600;
+}
+
+.footer-links span {
+    margin: 0 10px;
+    color: #ccc;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPREC Club Hub | Explore</title>
+    <link rel="stylesheet" href="clubs.css">
+    <script src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>GPREC Club Hub</h1>
+        <p>Explore, Engage, Excel</p>
+        <div class="search-bar-container">
+    <input type="text" id="clubSearch" placeholder="Search for a club..." onkeyup="filterClubs()">
+</div>
+
+<div class="indicators">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+</div>
+    </header>
+
+    <main class="club-grid">
+    <div class="club-card">
+        <div class="carousel-container">
+            <div class="carousel">
+                <img src="https://via.placeholder.com/300x150/800000/D4AF37?text=Event+1" alt="Event 1">
+                <img src="https://via.placeholder.com/300x150/D4AF37/800000?text=Event+2" alt="Event 2">
+                <img src="https://via.placeholder.com/300x150/444/fff?text=Event+3" alt="Event 3">
+            </div>
+            <div class="indicators"></div> 
+        </div>
+
+        <div class="club-details">
+            <h3>Club 1: The Innovators</h3>
+            <div class="info-row">
+                <strong>Organizers:</strong> <span>John Doe, Jane Smith</span>
+            </div>
+            <div class="info-row">
+                <strong>Mobile:</strong> <span>+91 98765 43210</span>
+            </div>
+            <div class="info-row">
+                <strong>Ongoing Events:</strong> <span class="event-tag">Tech Expo 2024</span>
+            </div>
+            
+            <div class="card-footer">
+                <a href="#" class="club-link" onclick="clubpage()">Visit Club Page</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

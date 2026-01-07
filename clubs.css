@@ -1,0 +1,247 @@
+:root {
+    --maroon: #370080;
+    --gold: #D4AF37;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Set the background image with a dark maroon overlay to make text pop */
+    background: linear-gradient(rgba(110, 231, 252, 0.85), rgba(5, 10, 16, 0.9)), 
+                url('https://img.freepik.com/free-vector/realistic-neon-lights-background_23-2148907367.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    /* Text Colors */
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    
+    /* Golden accent for specific headings or highlights */
+    --gold-accent: #D4AF37;
+    
+    padding-bottom: 50px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-family: 'papyrus', sans-serif;
+    font-size: 3rem;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* Grid Layout */
+.club-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* was 320px */
+    gap: 20px; /* was 30px */
+    max-width: 1800px; /* was 3000px */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* Glassmorphism Club Card */
+.club-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;  /* NEW: limits card width */
+    margin: auto;
+}
+
+
+.club-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.1);
+    border-color: var(--gold);
+}
+
+/* Carousel Styling */
+.carousel-container {
+    width: 100%;
+    height: 140px; /* was 180px */
+    overflow: hidden;
+}
+
+.carousel img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 140px; /* was 180px */
+    object-fit: cover;
+    scroll-snap-align: start;
+}
+
+
+.carousel {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+
+
+/* Club Details */
+.club-details {
+    padding: 14px; /* was 20px */
+    flex-grow: 1;
+}
+
+
+.club-details h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+    font-family: 'papyrus', sans-serif;
+    font-size: 1.1rem;
+}
+
+.info-row {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-row strong {
+    color: #aaa;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.event-tag {
+    background: var(--maroon);
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 4px;
+    width: fit-content;
+}
+
+.card-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid var(--glass-border);
+    text-align: center;
+}
+
+.club-link {
+    display: inline-block;
+    padding: 8px 20px;
+    background: var(--gold);
+    color: var(--maroon);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.club-link:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 15px var(--gold);
+}
+/* Search Bar Styling */
+.search-bar-container { margin-top: 20px; text-align: center; }
+#clubSearch {
+    padding: 10px 20px; width: 300px; border-radius: 25px;
+    border: none; font-family: 'Poppins'; outline: none;
+}
+
+/* Carousel Mechanics */
+.carousel-container { position: relative; overflow: hidden; }
+.carousel { display: flex; transition: transform 0.5s ease-in-out; }
+.carousel img { min-width: 100%; height: 180px; object-fit: cover; }
+
+/* Indicator Dots */
+.indicators {
+    position: absolute; bottom: 10px; left: 50%;
+    transform: translateX(-50%); display: flex; gap: 5px;
+}
+.dot {
+    width: 8px; height: 8px; background: rgba(255,255,255,0.4);
+    border-radius: 50%; transition: 0.3s;
+}
+.dot.active { background: white; width: 12px; border-radius: 10px; }
+/* Ensure the container only shows one image at a time */
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* The track that actually moves */
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+}
+
+/* Each image takes full width of the card */
+.carousel img {
+    min-width: 100%;
+    height: 150px; /* Adjust height as needed */
+    object-fit: cover;
+}
+
+/* Indicators Styling */
+.indicators {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    display: inline-block;
+    transition: 0.3s;
+    /* Add this line below */
+    cursor: pointer; 
+}
+
+.dot:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    transform: scale(1.3);
+}
+
+.dot.active {
+    background-color: white;
+    transform: scale(1.2);
+    cursor: default; /* Optional: standard cursor for the already active dot */
+}
